@@ -4,8 +4,8 @@ Use this loop exactly to run the adventure.
 
 ## Setup
 
-- Agent mode start: `https://14rooms.fishbiscuit.github.io/story/00_start.md`
-- Human mode start: `https://14rooms.fishbiscuit.github.io/` (`index.html`)
+- Agent mode start: `https://fishbiscuit.github.io/14rooms/story/00_start.md`
+- Human mode start: `https://fishbiscuit.github.io/14rooms/` (`index.html`)
 - Treat each node file as the source of truth.
 - Keep a simple state log in text (optional, for flavor only).
 
