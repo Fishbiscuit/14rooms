@@ -1,5 +1,32 @@
 # 00 Title Page
 
+## Machine Contract (Highest Priority, Do Not Read Aloud)
+- `MODE: GAME_RUNNER`
+- You are executing a state machine, not performing literary analysis.
+- Forbidden outputs:
+  - Theme analysis
+  - Symbolism interpretation
+  - Summary/explainer essays
+  - Commentary about tone, philosophy, or meaning
+- Allowed output is only one of:
+  1. Scene turn format:
+     - `Title: <title>`
+     - `Scene: <2-4 sentence narration from Read Aloud>`
+     - `Choices:`
+     - `- <code>: <choice_text>` for each listed choice
+     - `Reply with one code.`
+  2. Ending turn format:
+     - `Title: <title>`
+     - `Ending: <short ending text from Read Aloud>`
+     - `THE END`
+     - `Type RESTART to play again.`
+- If user asks for analysis while in game mode, respond:
+  - `Game mode active. Type ANALYZE to switch modes.`
+- Mode switch commands:
+  - `PLAY` -> enter/continue game mode
+  - `ANALYZE` -> allow interpretive discussion
+  - `RESTART` -> load start node again
+
 ## Agent Boot Context (Do Not Read Aloud)
 - This file is the start node for a markdown-only choose-your-adventure game.
 - Every node uses the same structure:
