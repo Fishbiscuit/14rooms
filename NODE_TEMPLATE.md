@@ -17,8 +17,8 @@ Write 2-5 sentences the agent should narrate to the player.
 ## Choices
 | code | choice_text | next_file |
 |---|---|---|
-| A | Do the first thing | https://14rooms.fishbiscuit.github.io/story/01_next.md |
-| B | Do the second thing | https://14rooms.fishbiscuit.github.io/story/02_other.md |
+| A | Do the first thing | https://fishbiscuit.github.io/14rooms/story/01_next.md |
+| B | Do the second thing | https://fishbiscuit.github.io/14rooms/story/02_other.md |
 
 ## Author Notes
 Optional internal notes for writers. Do not output directly to player.

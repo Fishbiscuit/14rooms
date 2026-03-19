@@ -23,8 +23,8 @@ Let an agent run a branching story by:
 
 ## Quick Start
 
-1. Human entrypoint: open `index.html` on GitHub Pages (`https://14rooms.fishbiscuit.github.io/`).
-2. Agent entrypoint: start at `https://14rooms.fishbiscuit.github.io/story/00_start.md`.
+1. Human entrypoint: open `index.html` on GitHub Pages (`https://fishbiscuit.github.io/14rooms/`).
+2. Agent entrypoint: start at `https://fishbiscuit.github.io/14rooms/story/00_start.md`.
 3. Tell the agent to follow `AGENT_LOOP.md`.
 4. Player replies with a choice code like `A` or `B`.
 5. Agent opens the `next_file` from the current node's choices table.
@@ -34,5 +34,5 @@ Let an agent run a branching story by:
 
 - Every node must use the same headings as `NODE_TEMPLATE.md`.
 - Choice codes should be short and unique per node (`A`, `B`, `C`).
-- `next_file` should be a full URL on the deployed domain (for this project: `https://14rooms.fishbiscuit.github.io/...`).
+- `next_file` should be a full URL on the deployed domain (for this project: `https://fishbiscuit.github.io/14rooms/...`).
 - Ending nodes must set `node_type: ending` and have no choices table.
